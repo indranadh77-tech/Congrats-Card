@@ -1,0 +1,85 @@
+/* Write your code here. */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+.bg-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/congrats-card-bg.png');
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.heading {
+  color: #0f172a;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.card-container {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  margin-bottom: 16px;
+}
+
+.name {
+  color: #0f172a;
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.description {
+  color: #475569;
+  font-size: 16px;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.watch-img {
+  width: 180px;
+  height: 180px;
+}
+
+/* Responsive styles for smaller mobile screens */
+@media (max-width: 576px) {
+  .heading {
+    font-size: 24px;
+  }
+  .card-container {
+    padding: 24px;
+  }
+  .profile-img {
+    width: 90px;
+    height: 90px;
+  }
+  .watch-img {
+    width: 140px;
+    height: 140px;
+  }
+}
